@@ -89,3 +89,7 @@ Claude Desktop writes server logs to `%APPDATA%\Claude\logs\mcp-server-personal-
 ## Tech
 
 Python 3.10+, [MCP Python SDK v2](https://github.com/modelcontextprotocol/python-sdk) (`MCPServer`), SQLite, httpx, Open-Meteo.
+
+## License
+
+[MIT](LICENSE) © 2026 Sai Harshitha
