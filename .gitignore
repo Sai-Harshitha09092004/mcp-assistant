@@ -2,3 +2,4 @@
 __pycache__/
 *.db
 claude_desktop_config.backup.json
+*.mp4

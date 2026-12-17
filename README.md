@@ -1,5 +1,9 @@
 # Personal Assistant MCP Server
 
+![Claude using this MCP server to read my tasks, calendar and the weather, then plan my day](demo.gif)
+
+*Claude Desktop calling this server's `daily_briefing` and `get_weather` tools: it finds a calendar clash and an overdue task, then builds a schedule (sped up 1.5×).*
+
 An [MCP](https://modelcontextprotocol.io) server that connects Claude to a **database**, a **calendar**, and an **external API**, so you can say things like:
 
 > "Add a high-priority task to finish my resume by Friday, book a gym session tomorrow 6–7pm, and tell me if it'll rain."
@@ -37,6 +41,7 @@ cd D:\mcp-assistant
 python -m venv .venv
 .\.venv\Scripts\python.exe -m pip install -r requirements.txt
 .\.venv\Scripts\python.exe test_client.py   # smoke test: calls every tool
+.\.venv\Scripts\python.exe seed_demo.py     # optional: sample tasks and events for a demo
 ```
 
 ## Connect to Claude Desktop
